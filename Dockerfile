@@ -4,7 +4,7 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 # postinstall 의 patch-package 가 읽는 패치. npm ci 전에 있어야 한다.
 COPY patches ./patches
-RUN npm ci
+RUN npm ci --include=dev
 COPY . .
 RUN npm run build
 
