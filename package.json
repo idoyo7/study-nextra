@@ -2,6 +2,11 @@
   "name": "study-nextra",
   "version": "1.0.0",
   "private": true,
+  "//": [
+    "patches/nextra-theme-docs+4.6.1.patch: Layout 이 children 을 빼고 zod 검사를 해서 zod 4.4+ 에서 전 라우트가 깨진다(nextra#4990, 미릴리스). nextra-theme-docs 가 올라가 postinstall 이 실패하면 새 버전에 수정이 들었는지 확인하고 patches/, patch-package, postinstall, Dockerfile 의 COPY patches 를 지운다.",
+    "overrides katex: GHSA-238p-pmpm-9mq7. 상위 패키지가 ^0.18.2 이상을 선언하면 해당 항목을 지운다.",
+    "overrides @ts-morph/common>minimatch: GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4. nextra 가 ts-morph 29 이상을 쓰면 지운다."
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",
