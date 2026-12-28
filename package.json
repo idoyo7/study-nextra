@@ -18,5 +18,19 @@
   "devDependencies": {
     "pagefind": "^1.5.2",
     "patch-package": "8.0.1"
+  },
+  "overrides": {
+    "nextra": {
+      "katex": "^0.18.2"
+    },
+    "rehype-katex": {
+      "katex": "^0.18.2"
+    },
+    "micromark-extension-math": {
+      "katex": "^0.18.2"
+    },
+    "mermaid": {
+      "katex": "^0.18.2"
+    }
   }
 }
